@@ -14,5 +14,56 @@
   "damagePoly" : [ [-80, 0], [-52, -52], [0, -80], [52, -52], [80, 0], [52, 52], [0, 80], [-52, 52] ],
   "damageType" : "IgnoresDef",
 	"damageKind" : "electric",
-	"damageTeam" : {"type" : "indiscriminate"}
+	"damageTeam" : {"type" : "indiscriminate"},
+	
+	"periodicActions": [
+    {
+			"time": 0,
+			"repeat": false,
+      "action" : "loop",
+      "count" : 50,
+      "body" : [
+				{
+					"action": "particle",
+					"rotate": true,
+					"specification": {
+						"type": "streak",
+						"layer": "front",
+						"fullbright": true,
+						"destructionAction": "shrink",
+						"color": [150, 248, 250, 255],
+						"collidesForeground": false,
+						"length": 15,
+						"timeToLive": 0,
+						"destructionTime": 0.25,
+						"variance": {
+							"size": 0.5,
+							"initialVelocity": [75, 75],
+							"length": 7.5
+						}
+					}
+				},
+				{
+					"action": "particle",
+					"rotate": true,
+					"specification": {
+						"type": "streak",
+						"layer": "front",
+						"fullbright": true,
+						"destructionAction": "shrink",
+						"color": [4, 239, 244, 255],
+						"collidesForeground": false,
+						"length": 10,
+						"timeToLive": 0,
+						"destructionTime": 0.25,
+						"variance": {
+							"size": 0.5,
+							"initialVelocity": [60, 60],
+							"length": 5
+						}
+					}
+				}
+			]
+		}
+  ]
 }
