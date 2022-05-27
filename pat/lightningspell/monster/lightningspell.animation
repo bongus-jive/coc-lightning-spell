@@ -1,0 +1,32 @@
+{
+	"animatedParts" : {
+		"stateTypes" : {
+			"bolt" : {
+				"default" : "0",
+				"states" : {
+					"0" : { //stupid
+						"mode" : "transition",
+						"transition" : "1",
+						"cycle" : 0
+					},
+					"1" : {
+						"mode" : "transition",
+						"transition" : "2",
+						"cycle" : 0.75
+					},
+					"2" : {
+						"mode" : "transition",
+						"transition" : "3",
+						"cycle" : 0.33
+					},
+					"3" : {}
+				}
+			}
+		}
+	},
+	"sounds" : {
+		"1" : ["/pat/lightningspell/sfx/magic_bottle_fall_05.ogg"],
+		"2" : ["/pat/lightningspell/sfx/bottle_break_04_lightning_01.ogg"],
+		"3" : ["/pat/lightningspell/sfx/lightning_amb_01.ogg"]
+	}
+}

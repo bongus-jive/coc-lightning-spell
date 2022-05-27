@@ -1,0 +1,63 @@
+{
+  "type" : "pat_lightningspell",
+
+	"animation" : "lightningspell.animation",
+  "categories" : ["pat_lightningspell"],
+  "parts" : [],
+  "dropPools" : [],
+
+  "baseParameters" : {
+    "initialScriptDelta" : 1,
+    "scripts" : ["/pat/lightningspell/monster/monster.lua"],
+		"animationScripts" : ["/pat/lightningspell/monster/anim.lua"],
+		
+		"lightningCfg" : {
+			"colors" : ["#04F0F5", "#96F9FB", "#FFFFFF"],
+			"light" : [0, 255, 255],
+			"width" : 5,
+			"time" : 0.5,
+			"displacement" : 2.5,
+			"forks" : 2,
+			"forkChance" : 0.1,
+			"forkAngleRange" : 0.5
+		},
+		
+		"persistent" : false,
+		"metaBoundBox" : [-1, -1, 1, 1],
+    "scale" : 1.0,
+		
+		"movementSettings" : {
+			"collisionEnabled" : false,
+			"gravityEnabled" : false,
+			"collisionPoly" : [[0.1, 0.1], [0.1, -0.1], [-0.1, -0.1], [-0.1, 0.1]]
+		},
+		
+		
+    "damageTeamType" : "ghostly",
+    "bodyMaterialKind" : "robotic",
+    "knockoutTime" : 0.1,
+    "knockoutEffect" : "",
+		
+    "statusSettings" : {
+      "statusProperties" : {
+        "targetMaterialKind" : "robotic"
+      },
+			
+      "primaryScriptSources" : [],
+      "primaryScriptDelta" : 0,
+			
+      "appliesEnvironmentStatusEffects" : false,
+      "appliesWeatherStatusEffects" : false,
+      "minimumLiquidStatusEffectPercentage" : 0.1,
+
+      "resources" : {
+        "health" : {"maxValue" : 1, "initialValue" : 1}
+      }
+    },
+
+    "mouthOffset" : [0, 0],
+    "feetOffset" : [0, 0],
+    "capturable" : false,
+    "relocatable" : false
+  }
+}

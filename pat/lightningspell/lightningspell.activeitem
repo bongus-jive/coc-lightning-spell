@@ -1,0 +1,30 @@
+{
+  "itemName" : "pat_lightningspell",
+  "shortdescription" : "Lightning Spell",
+  "description" : "Electrocute your enemies with a bolt of lightning!",
+  "category" : "drink",
+  "rarity" : "Rare",
+  "tooltipKind" : "pat_lightningspell",
+	"tooltipFields" : {"subtitle" : "Spell", "priceLabel" : "7000"},
+  "twoHanded" : false,
+  "maxStack" : 1000,
+	"price" : 0,
+  "inventoryIcon" : [
+		{"image" : "lightningspell.png"},
+		{"image" : "lightningspellicon.png"}
+	],
+	
+	"animationCustom" : {
+		"animatedParts" : {"parts" : {
+      "spell" : {"properties" : {"image" : "lightningspell.png", "zLevel" : -1}},
+      "spellfb" : {"properties" : {"image" : "lightningspellfb.png", "fullbright" : true}}
+		}},
+		"sounds" : {"use" : []}
+	},
+  "scripts" : ["lightningspell.lua"],
+	
+	"effectSource" : "/effects/drinking.effectsource:definition",
+	"monsterType" : "pat_lightningspell",
+	"effectName" : "pat_lightningspell",
+	"useDuration" : 0.25
+}

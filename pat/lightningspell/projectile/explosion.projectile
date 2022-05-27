@@ -1,0 +1,18 @@
+{
+  "projectileName" : "pat_lightningspellexplosion",
+  "image" : "explosion.png",
+  "timeToLive" : 0.2,
+  "animationCycle" : 0.2,
+  "animationLoops" : false,
+  "frameNumber" : 6,
+  "speed" : 0,
+  "bounces" : -1,
+	"piercing" : true,
+  "flippable" : true,
+  "fullbright" : true,
+  "lightColor" : [0, 255, 255],
+  "damagePoly" : [ [-80, 0], [-52, -52], [0, -80], [52, -52], [80, 0], [52, 52], [0, 80], [-52, 52] ],
+  "damageType" : "IgnoresDef",
+	"damageKind" : "electric",
+	"damageTeam" : {"type" : "indiscriminate"}
+}

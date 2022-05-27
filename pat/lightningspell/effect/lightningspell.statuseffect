@@ -1,0 +1,7 @@
+{
+  "name" : "pat_lightningspell",
+  "effectConfig" : {},
+  "defaultDuration" : 1,
+  "scripts" : ["lightningspell.lua"],
+	"animationConfig" : "lightningspell.animation"
+}

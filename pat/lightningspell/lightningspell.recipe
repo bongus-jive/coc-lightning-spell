@@ -1,0 +1,7 @@
+{
+  "input" : [
+    ["liquidfuel", 7]
+  ],
+  "output" : ["pat_lightningspell"],
+  "groups" : [ "craftingmedical2", "buffs" ]
+}
